@@ -715,6 +715,7 @@ h3,
 
 .support-policy-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 18px;
   margin-top: 24px;
 }
@@ -727,6 +728,44 @@ h3,
 
 .support-policy-links a:hover {
   text-decoration: underline;
+}
+
+.deletion-contact {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+}
+
+.deletion-email-action {
+  max-width: 100%;
+  text-align: center;
+}
+
+.deletion-email-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.deletion-email-address {
+  overflow-wrap: anywhere;
+  user-select: text;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.deletion-copy-button {
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
 }
 
 @media (max-width: 700px) {

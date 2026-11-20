@@ -69,6 +69,11 @@ export default function GameSupportPage({ game }: { game: Game }) {
       <nav className="support-policy-links" aria-label="Legal">
         <Link href={`/games/${game.slug}/privacy`}>{copy.privacyLink}</Link>
         <Link href={`/games/${game.slug}/terms`}>{copy.termsLink}</Link>
+        {game.slug === 'hunter-tower' && (
+          <Link href="/games/hunter-tower/account-deletion">
+            {lang === 'ko' ? '계정 및 데이터 삭제 요청' : 'Request account and data deletion'}
+          </Link>
+        )}
       </nav>
     </div>
   );

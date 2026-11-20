@@ -113,6 +113,8 @@ Depending on your jurisdiction, you may have rights to **access, correct, delete
 
 Contact: \`cs.team@rgames.co.kr\`
 
+[Request Hunter Tower account and data deletion](/games/hunter-tower/account-deletion)
+
 ### 8. Ads, similar technologies, and consent
 - **Ad SDKs** may process advertising identifiers and related data.
 - Users in the **EEA, UK, and Switzerland** are shown an **in-app ad privacy consent dialog** on first launch. If you **agree**, your device's advertising identifier is used for **personalized ads**; if you **decline**, **non-personalized ads** are shown. Declining does not affect gameplay or ad rewards. Your choice is stored only on your device and can be changed at any time (including withdrawing consent) in **Settings → Ad Privacy Options** in the App. Region is determined from the SIM/network country or the device's region setting.
