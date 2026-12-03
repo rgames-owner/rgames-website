@@ -1,6 +1,6 @@
 /* AUTO-GENERATED — do not edit by hand.
  * Run: npm run sync:patch-notes
- * Generated: 2026-10-27T07:25:39.218Z
+ * Generated: 2026-12-03T10:48:59.684Z
  * Sources:
  *   ../Hunter_Tower/Assets/Project/Localization/Tables/UI.csv
  *   ../Hunter_Tower/Assets/Project/ScriptableObjects/Data/PatchNoteTable.asset
@@ -10,6 +10,20 @@ import type { GamePatchNotes } from '@/lib/games/types';
 export const hunterTowerPatchNotes: GamePatchNotes = {
   title: { ko: "업데이트 내역", en: "Update History" },
   entries: [
+    {
+      version: "1.2.0",
+      body: {
+        ko: "• 도전 메뉴의 경쟁전에 속성타워가 열립니다. 일곱 속성의 탑에 헌터와 계승자를 배치하고, 10층마다 등장하는 보스를 돌파해 500층에 도전하세요.\n• 카드 100종 중 최대 6종으로 덱을 구성하세요. 카드 선택을 미뤄도 되고, 자리를 비운 동안에는 마지막으로 플레이한 탑에 골드와 경험치가 쌓입니다.\n• 매주 한 속성을 골라 최고층 순위에 도전하세요. 같은 층이면 먼저 기록을 제출한 사람이 앞섭니다. 주간 순위에 따라 속성석과 시간 단축권을 우편으로 받습니다.\n• 헌터와 계승자에게 속성을 부여하고 속성석으로 강화할 수 있습니다. 도감의 속성 탭에서 본편에 적용되는 보너스를 확인하세요.\n• 헌터를 S등급까지 강화할 수 있습니다. S등급 헌터에게 전용 외형과 공격 모션을 추가했습니다.\n• 설정에 특수강화 초기화 잠금을 추가했습니다. 7일 출석 보상은 메뉴에서 원하는 때에 열어 받을 수 있습니다.\n• 합체, 전투, 강화, 제작 효과음을 새롭게 바꿨습니다.\n• 여러 문제를 수정했습니다.",
+        en: "• Find the new Elemental Tower under Competitive in the Challenge menu. Deploy your Hunters and Successor across seven elemental towers, face a boss every 10 floors, and climb to floor 500.\n• Build a deck with up to 6 of the 100 card types. You can choose your cards later. While you’re away, the last tower you played earns Gold and EXP.\n• Choose one element each week and compete to reach the highest floor. When players tie, the first to submit that floor ranks higher. Your weekly rank earns you Element Stones and Time Reduction Tickets by mail.\n• Assign elements to Hunters and your Successor, then strengthen those elements with Element Stones. The Elements tab in the Codex shows which bonuses apply in the main game.\n• Hunters can now reach Grade S. Grade S Hunters have unique appearances and attack animations.\n• You can now lock Special Enhancement resets in Settings. Open 7-Day Check-in from the menu to claim your rewards when you choose.\n• Updated the sound effects for merging, combat, enhancement, and crafting.\n• Fixed various issues.",
+      },
+    },
+    {
+      version: "1.1.10",
+      body: {
+        ko: "• 헌터와 계승자의 특수강화를 한 번에 여러 단계 올릴 수 있습니다. 무료 초기화 시 강화 비용의 75%를 소울스톤으로 돌려받습니다. 소수점은 버리며, 지출 기록이 없는 기존 강화는 현재 할인율로 계산합니다.\n• 헌터와 계승자의 특수강화에서 공격속도 상한을 초과한 레벨은 공격력을, 이동속도 상한을 초과한 레벨은 생명력을 각각 레벨당 0.5% × 특수강화 효과 배율만큼 높입니다.\n• 일일·강화던전 클리어와 소탕 시 단계당 소울스톤 3개를 지급합니다. 장비의 도전 보너스는 별도로 더하며, 결과 화면에서 기본 보상과 추가 보상을 확인할 수 있습니다.\n• 스마트 자동강화에서 골드 자동강화와 ‘계승 후 장비 자동 장착’을 켜면 계승 전 공용 장비 배치를 복원합니다.\n• 계승자 자동 소환 위치를 최고 도달층보다 지정한 층수만큼 낮게 설정할 수 있습니다. 자동화 유물 표기를 +0~+9로 통일했습니다.\n• 도감 첫 화면에 일반 몬스터 처치 골드 증가율을 추가했습니다. 축약된 숫자를 누르면 현재 언어의 단위로 표시됩니다.\n• 펫 편성이 통합 프리셋에 포함되어 타워·강화던전·방치 보상이 각각 지정한 프리셋의 펫을 사용합니다.\n• 펫 상세 화면을 성장·편성·미리보기 탭으로 개편했습니다. 미리보기에서는 펫 결정을 쓰지 않고 레벨업·진화·초월 결과를 확인할 수 있습니다.\n• 펫 미믹의 보조 효과를 골드로, 리자드맨의 보조 효과를 생명력으로 바꿨습니다.\n• AUTO 설정에서 액티브 스킬마다 자동 사용을 따로 켜고 끌 수 있습니다.\n• 이번 런 직업이 아크면 일일 던전 평일에도 계승자가 출전하고, 소환될 때 25% 확률로 각성, 5% 확률로 초월 계승자가 나옵니다(해금한 경우).\n• 장비를 장착하지 않은 부위도 특수옵션을 변경하고 효과를 받을 수 있습니다.\n• 원정 출발 전에 단축된 소요 시간을 확인할 수 있습니다.\n• 도감 수집 보상을 조정했습니다. 장비는 묶음을 모두 모으지 않아도 모은 만큼 수집 점수를 받습니다.\n• 전직·펫·스마트 자동강화·원정 가이드를 추가하고 장비·헌터·계승자 가이드를 보완했습니다.\n• 태블릿·폴더블 등 넓은 화면에서 강화던전 버튼이 가려지던 문제를 수정했습니다.\n• 여러 문제를 수정했습니다.",
+        en: "• Upgrade multiple Special Enhancement levels at once or reset a Hunter’s or Successor’s Special Enhancements for free. Resets refund 75% of Soul Stones spent, rounded down; existing enhancements without spending records use the current discount.\n• For Hunters and Successors, Each Special Enhancement level beyond the Attack Speed cap increases ATK, and each level beyond the Move Speed cap increases HP, by 0.5% × the Special Enhancement effect multiplier.\n• Daily and Enhancement Dungeon clears and sweeps grant 3 Soul Stones per stage. Equipment Challenge bonuses are added separately; results show base and bonus rewards.\n• In Smart Auto-Upgrade, enable Gold level upgrades and “Restore equipment after prestige” to restore your shared equipment assignments from before Succession.\n• Successor Auto-Summon can select a floor a set number below your highest reached floor. Automation relic levels now use +0 to +9.\n• The Codex home screen shows the Gold gain bonus from defeating normal monsters. Tap an abbreviated number to see it in the units of your current language.\n• Pet formations are now part of Unified Presets: the Tower, Enhancement Dungeon and Idle rewards each use the pets of their assigned preset.\n• The pet details screen now has Growth, Formation and Preview tabs. Preview shows Level Up, Evolve and Transcend results without spending Pet Crystals.\n• The Mimic pet's Sub effect is now Gold, and the Lizardman pet's Sub effect is now HP.\n• In AUTO Settings, you can turn automatic use on or off for each Active Skill.\n• If your current run job is Arc, a Successor also joins the Daily Dungeon on weekdays, and each summon has a 25% chance to be Awakened and a 5% chance to be Transcended (once unlocked).\n• Special Options can now be changed and take effect even on slots with no equipment equipped.\n• You can now see the shortened duration before sending an Expedition.\n• Codex collection rewards have been adjusted. Equipment now earns Collection Score for each piece collected, even if the group is not complete.\n• Added Job Advancement, Pet, Smart Auto-Upgrade and Expedition guides, and updated the Equipment, Hunter and Successor guides.\n• Fixed an issue where Enhancement Dungeon buttons were hidden on wide screens such as tablets and foldables.\n• Fixed various issues.",
+      },
+    },
     {
       version: "1.1.9",
       body: {
