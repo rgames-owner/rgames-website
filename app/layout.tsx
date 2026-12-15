@@ -4,6 +4,7 @@ import { LangProvider } from '@/components/LangProvider';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import './globals.css';
+import '../tokens.css';
 
 const jua = Jua({ weight: '400', subsets: ['latin'], variable: '--font-jua' });
 const notoSansKr = Noto_Sans_KR({
@@ -12,14 +13,16 @@ const notoSansKr = Noto_Sans_KR({
   variable: '--font-noto',
 });
 
+const description = 'Discover the games of R Games, a mobile game studio in Incheon, South Korea.';
+
 export const metadata: Metadata = {
+  metadataBase: new URL('https://rgames.co.kr'),
   title: 'R GAMES',
-  description:
-    'R Games is a small mobile game studio. Developers of Hunter Tower: Offline IDLE RPG.',
+  description,
   icons: { icon: '/logo.png' },
   openGraph: {
     title: 'R GAMES',
-    description: 'R Games — the mobile game studio behind Hunter Tower.',
+    description,
     images: ['/logo.png'],
   },
 };

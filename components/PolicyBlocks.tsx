@@ -28,17 +28,10 @@ export default function PolicyBlocks({ blocks }: { blocks: PolicyBlock[] }) {
       {blocks.map((b, i) => {
         switch (b.type) {
           case 'h2':
-            return (
-              <h2 className="policy-h2" key={i}>
-                {b.text}
-              </h2>
-            );
           case 'h3':
-            return (
-              <h3 className="policy-h3" key={i}>
-                {b.text}
-              </h3>
-            );
+            return /^\d+\.\d/.test(b.text)
+              ? <h3 key={i}>{b.text}</h3>
+              : <h2 id={'section-' + i} key={i}>{b.text}</h2>;
           case 'p':
             return (
               <p className="policy-p" key={i}>
@@ -73,7 +66,7 @@ export default function PolicyBlocks({ blocks }: { blocks: PolicyBlock[] }) {
             );
           case 'table':
             return (
-              <div className="policy-table-wrap" key={i}>
+              <div className="policy-table-wrap" tabIndex={0} key={i}>
                 <table className="policy-table">
                   <thead>
                     <tr>

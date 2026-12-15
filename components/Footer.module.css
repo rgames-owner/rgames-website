@@ -1,0 +1,88 @@
+/* Hallmark · component: footer · Midnight · public company details */
+.footer :global(.footer-top) {
+  flex-wrap: wrap;
+}
+
+.details {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm) var(--space-lg);
+}
+
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.social a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--color-ivory);
+  border-radius: 50%;
+  transition: color var(--dur-short), background-color var(--dur-short);
+}
+
+.social span {
+  width: 21px;
+  height: 21px;
+  background-color: currentColor;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+
+.social a:active { background: var(--color-rule); }
+
+.footer :global(.footer-links) {
+  flex-wrap: wrap;
+  gap: 0 var(--space-md);
+}
+
+.footer :global(.footer-legal) {
+  text-wrap: balance;
+}
+
+.footer :global(.footer-links a),
+.footer :global(.footer-legal a) {
+  white-space: nowrap;
+}
+
+.footer :global(.footer-links a) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.footer :global(.footer-legal a) {
+  color: inherit;
+}
+
+.footer a:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.footer a:active { opacity: .75; }
+
+@media (hover: hover) {
+  .footer :global(.footer-legal a:hover) { color: var(--color-gold); }
+  .social a:hover { color: var(--color-gold); background: var(--color-rule); }
+}
+
+@media (max-width: 32rem) {
+  .footer :global(.footer-links) {
+    margin-left: 0;
+    width: 100%;
+    justify-content: space-between;
+    column-gap: var(--space-xs);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social a { transition: none; }
+}

@@ -1,0 +1,64 @@
+/* Hallmark · atmospheric · Midnight · concept 02 · gold over full-bleed illustrations */
+:root {
+  --color-night: #0b1017;
+  --color-panel: #111924;
+  --color-bar: #0e111b;
+  --color-edge: #13151e;
+  --color-yolk: #f4ca77;
+  --color-ivory: #fff6df;
+  --color-body: #c9cbd2;
+  --color-gold: #ffd284;
+  --color-sky: #bbd1ff;
+  --color-seal: #10121d;
+  --color-outline: #f4e3b9;
+  --color-seam: #fff6df96;
+  --color-rule: #fff6df30;
+  --color-shade: #0b0f19cf;
+  --color-vignette: #100f1c44;
+  --color-fade: #100b1466;
+  --color-shadow: #0b090ff7;
+  --color-parchment: oklch(87% .058 81);
+  --color-paper-line: oklch(47% .066 58 / .38);
+  --color-print: oklch(25% .046 45);
+  --color-rust: oklch(42% .124 31);
+  --color-copper: oklch(76% .095 67);
+  --color-focus: #ffdf98;
+  --font-world: Baskerville, "Baskerville Old Face", "Times New Roman", serif;
+  --font-studio: "Helvetica Neue", "Apple SD Gothic Neo", var(--font-noto), sans-serif;
+  --font-brand: "Avenir Next", var(--font-noto), sans-serif;
+  --space-xs: 0.5rem;
+  --space-sm: 0.875rem;
+  --space-md: 1.25rem;
+  --space-lg: 2rem;
+  --space-xl: clamp(3rem, 6vw, 6rem);
+  --space-page: clamp(1.25rem, 5vw, 6rem);
+  --text-small: 0.875rem;
+  --text-normal: 1rem;
+  --text-lead: clamp(1rem, 1.3vw, 1.1875rem);
+  --text-section: clamp(2rem, 4vw, 3.75rem);
+  --rule-line: 1px solid var(--color-rule);
+  --dur-short: 180ms;
+  --dur-art: 850ms;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+html:has(#top:is(.studio-home, .studio-game)),
+body:has(#top:is(.studio-home, .studio-game)) {
+  overflow-x: clip;
+  scroll-padding-top: var(--bar-height);
+  background: var(--color-night);
+  --bar-height: 4.4375rem;
+}
+
+@media (min-width: 46rem) {
+  html:has(#top:is(.studio-home, .studio-game)),
+  body:has(#top:is(.studio-home, .studio-game)) {
+    --bar-height: clamp(5.25rem, 7.72vw, 7rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(#top:is(.studio-home, .studio-game)) {
+    scroll-behavior: auto;
+  }
+}

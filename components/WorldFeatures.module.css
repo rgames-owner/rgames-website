@@ -1,0 +1,86 @@
+/* Hallmark · genre: atmospheric · macrostructure: Photographic · design-system: design.md · designed-as-app
+ * Hallmark · pre-emit critique: P5 H5 E4 S5 R5 V4 */
+.news, .collection > h2 {
+  width: min(100% - 2 * var(--space-page), 76rem);
+  margin-inline: auto;
+}
+.news { padding-block: var(--space-xl); }
+.news .stories, .collection .lineup {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-xl) var(--space-lg);
+  margin-top: var(--space-lg);
+}
+.highlight[data-accent=sky], .cast[data-accent=sky] { --tone: var(--color-sky); }
+.highlight a { display: flex; flex-direction: column; align-items: flex-start; height: 100%; }
+.banner { width: 100%; position: relative; aspect-ratio: 2.45; overflow: clip; }
+.banner img { object-fit: cover; object-position: center 51%; transition: transform var(--dur-art) var(--ease-out); }
+.highlight .label, .cast .world { color: var(--tone); font-size: var(--text-small); font-weight: 700; }
+.highlight .label { margin-block: var(--space-md) var(--space-xs); }
+.highlight h3 { font-size: clamp(1.75rem, 2.8vw, 2.625rem); color: var(--color-ivory); }
+.highlight p { margin-block: var(--space-sm) var(--space-md); text-wrap: pretty; font-size: var(--text-normal); }
+.action, .world {
+  display: inline-flex;
+  gap: var(--space-sm);
+  min-height: 44px;
+  align-items: center;
+  margin-top: auto;
+  border-bottom: 1px solid;
+  color: var(--tone);
+  font-weight: 700;
+}
+.action svg, .world svg { width: 1.3em; transition: transform var(--dur-short) var(--ease-out); }
+.collection .lineup { gap: 1px; background: var(--color-rule); }
+.collection > h2 { margin-inline: auto; }
+.cast {
+  isolation: isolate;
+  position: relative;
+  overflow: clip;
+  padding: var(--space-lg) var(--space-page) var(--space-md);
+  background: var(--color-night);
+  text-align: center;
+}
+.cast .landscape { z-index: -2; object-fit: cover; object-position: center 53%; opacity: .65; }
+.cast::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(var(--color-shade), transparent 40%, var(--color-night) 85%);
+}
+.cast .world { border: 0; gap: var(--space-xs); font-size: 1rem; }
+.world svg { transform: rotate(-40deg); }
+.stage {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  margin-inline: auto;
+  max-width: 34rem;
+}
+.stage button { border: 1px solid var(--color-seam); border-radius: 50%; background: var(--color-fade); }
+.stage svg { width: 1.25rem; }
+.stage button:first-child { transform: rotate(180deg); }
+.portrait { position: relative; height: clamp(17rem, 26vw, 25rem); }
+.portrait img { object-fit: contain; filter: drop-shadow(0 .65rem .75rem var(--color-shade)); }
+.cast[data-accent=gold] .portrait img { transform: scale(1.11); }
+.bio { position: relative; margin-top: var(--space-sm); }
+.bio span { color: var(--tone); font-size: var(--text-small); }
+.bio h3 { margin-top: .25rem; font-size: clamp(2rem, 3vw, 3rem); }
+.bio p { max-width: 28rem; min-height: 3.6em; margin: var(--space-xs) auto 0; font-size: var(--text-normal); text-wrap: balance; }
+.dots { display: flex; justify-content: center; }
+.dots button::after { content: ""; width: .5rem; height: .5rem; transform: rotate(45deg); border: 1px solid var(--color-body); }
+.dots button[aria-pressed=true]::after { background: var(--tone); border-color: var(--tone); }
+@media (max-width: 45.999rem) {
+  .news .stories, .collection .lineup { grid-template-columns: minmax(0, 1fr); }
+  .banner { aspect-ratio: 2; }
+  .portrait { height: clamp(14rem, 69vw, 20rem); }
+  .cast { padding-top: var(--space-md); }
+}
+@media (hover: hover) {
+  .highlight a:hover .banner img { transform: scale(1.04); }
+  .highlight a:hover .action svg { transform: translateX(.25rem); }
+  .stage button:hover, .dots button:hover::after { border-color: var(--tone); background: var(--color-rule); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .highlight a:hover .banner img, .highlight a:hover .action svg { transform: none; }
+}

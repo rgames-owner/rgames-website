@@ -81,13 +81,8 @@ h3,
 .header-logo {
   display: flex;
   align-items: center;
-  gap: 10px;
-}
-
-.header-logo span {
-  font-family: var(--font-jua), "Jua", sans-serif;
-  font-size: 22px;
-  letter-spacing: 0.5px;
+  justify-content: center;
+  min-width: 44px;
 }
 
 .header-nav {
@@ -792,18 +787,6 @@ h3,
   display: flex;
   align-items: center;
   gap: 10px;
-}
-
-.footer-top img {
-  background: var(--cream);
-  border-radius: 8px;
-  padding: 2px;
-}
-
-.footer-top span {
-  font-family: var(--font-jua), "Jua", sans-serif;
-  font-size: 18px;
-  color: var(--yellow);
 }
 
 .footer-links {

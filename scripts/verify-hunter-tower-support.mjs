@@ -10,6 +10,9 @@ const component = read('components/GameSupportPage.tsx');
 const support = read('lib/games/hunter-tower/support.ts');
 const game = read('lib/games/hunter-tower/index.ts');
 const home = read('components/Home.tsx');
+const homeGames = read('lib/home-games.ts');
+const gameRoute = read('app/games/[slug]/page.tsx');
+const gamePage = read('components/GamePage.tsx');
 const i18n = read('lib/i18n.ts');
 const css = read('app/globals.css');
 const policyFiles = [
@@ -29,8 +32,15 @@ assert.match(support, /Hunter Tower Support/);
 assert.match(support, /Player ID/);
 assert.match(support, /passwords or full payment-card details/i);
 assert.match(game, /support: hunterTowerSupport/);
-assert.match(home, /games\/\$\{ht\.slug\}\/support/);
-assert.match(home, /t\.footSupport/);
+assert.match(home, /games\/\$\{game\.slug\}/);
+assert.match(homeGames, /slug: 'hunter-tower'/);
+assert.match(homeGames, /if \(game\.support\) resources\.push\(\{ label: 'footSupport' as const, href: base \+ '\/support' \}\)/);
+assert.match(homeGames, /const base = '\/games\/' \+ game\.slug/);
+assert.match(gameRoute, /getHomeGames\(\)/);
+assert.match(gameRoute, /<GamePage game=\{games\[index\]\}/);
+assert.match(gamePage, /game\.resources\.map/);
+assert.match(gamePage, /href=\{resource\.href\}/);
+assert.match(gamePage, /t\[resource\.label\]/);
 assert.match(i18n, /footSupport: '고객지원'/);
 assert.match(i18n, /footSupport: 'Support'/);
 for (const path of policyFiles) {

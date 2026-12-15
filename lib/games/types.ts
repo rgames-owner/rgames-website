@@ -27,7 +27,12 @@ export interface GamePolicy {
 
 export interface PatchNoteEntry {
   version: string;
+  summary?: Record<Lang, string>;
   body: Record<Lang, string>;
+}
+
+export function patchHeadline(entry: PatchNoteEntry, lang: Lang) {
+  return entry.summary?.[lang] ?? entry.body[lang].split('\n')[0].replace(/^•\s*/, '');
 }
 
 export interface GamePatchNotes {

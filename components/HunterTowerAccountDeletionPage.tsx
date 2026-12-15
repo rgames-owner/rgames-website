@@ -3,6 +3,8 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { CONTACT } from '@/lib/i18n';
+import DocumentPage from './DocumentPage';
+import s from './DocumentPage.module.css';
 import { useLang } from './LangProvider';
 
 const copy = {
@@ -66,38 +68,30 @@ export default function HunterTowerAccountDeletionPage() {
   }
 
   return (
-    <article className="policy support-page">
-      <p className="policy-game-label">Hunter Tower · R Games</p>
-      <h1>{t.title}</h1>
-      <p className="support-intro">{t.intro}</p>
-
-      <section className="support-card deletion-contact" aria-label={t.email}>
-        <a className="btn-primary deletion-email-action" href={emailHref}>{t.action}</a>
-        <p>{t.instructions}</p>
-        <div className="deletion-email-row">
-          <a className="deletion-email-address" href={emailHref}>{CONTACT.csEmail}</a>
-          <button className="deletion-copy-button" type="button" onClick={copyAddress}>{t.copy}</button>
+    <DocumentPage game={{ slug: 'hunter-tower', title: 'Hunter Tower' }} art="studio" title={t.title} subtitle={t.intro}>
+      <div className={s.help}>
+        <section className={s.request} aria-label={t.email}>
+          <h2>{t.email}</h2>
+          <a className={s.address} href={emailHref}>{CONTACT.csEmail}</a>
+          <button className={s.copy} type="button" onClick={copyAddress}>{t.copy}</button>
+          {copyStatus && <p role="status">{t[copyStatus]}</p>}
+        </section>
+        <div className={s.instructions}>
+          <h2>{t.details}</h2>
+          <ul>{t.items.map(item => <li key={item}>{item}</li>)}</ul>
+          <p className={s.warning}>{t.warning}</p>
+          <h2>{t.afterTitle}</h2>
+          <p>{t.after}</p>
         </div>
-        {copyStatus && <p role="status">{t[copyStatus]}</p>}
+      </div>
+      <section className={s.contact}>
+        <p>{t.instructions}</p>
+        <a className={s.primary} href={emailHref}>{t.action} ↗</a>
       </section>
-
-      <section className="support-section" aria-labelledby="deletion-details">
-        <h2 className="policy-h2" id="deletion-details">{t.details}</h2>
-        <ul className="policy-list">
-          {t.items.map((item) => <li key={item}>{item}</li>)}
-        </ul>
-        <p className="support-warning">{t.warning}</p>
-      </section>
-
-      <section className="support-section" aria-labelledby="deletion-next">
-        <h2 className="policy-h2" id="deletion-next">{t.afterTitle}</h2>
-        <p className="policy-p">{t.after}</p>
-      </section>
-
-      <nav className="support-policy-links deletion-links" aria-label={lang === 'ko' ? '관련 페이지' : 'Related pages'}>
+      <nav className={s.related} aria-label={lang === 'ko' ? '관련 페이지' : 'Related pages'}>
         <Link href="/games/hunter-tower/privacy">{t.privacy}</Link>
         <Link href="/games/hunter-tower/support">{t.support}</Link>
       </nav>
-    </article>
+    </DocumentPage>
   );
 }

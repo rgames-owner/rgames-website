@@ -5,11 +5,6 @@ export interface PolicySection {
   b: string;
 }
 
-export interface Feature {
-  t: string;
-  d: string;
-}
-
 export interface CompanyRow {
   k: string;
   v: string;
@@ -19,129 +14,75 @@ export interface Dict {
   navGames: string;
   navCompany: string;
   navContact: string;
-  heroBadge: string;
-  heroTitle: string;
   heroDesc: string;
-  heroCta: string;
   gamesTitle: string;
-  htGenre: string;
-  htDesc: string;
-  getItOn: string;
-  upBadge: string;
-  upTitle: string;
-  upDesc: string;
+  studio: string;
+  upcoming: string;
+  learnMore: string;
+  download: string;
+  menu: string;
+  previousShot: string;
+  nextShot: string;
+  screenshot: string;
+  backToTop: string;
   companyTitle: string;
-  companyDesc: string;
   contactTitle: string;
   contactDesc: string;
-  addrLabel: string;
-  address: string;
+  footLegal1: string;
+  footEmail: string;
   footPrivacy: string;
   footTerms: string;
   footPatchNotes: string;
   footSupport: string;
-  footLegal1: string;
-  footLegal2: string;
-  footLegal3: string;
   privacyTitle: string;
   termsTitle: string;
   // 개인정보처리방침과 이용약관은 개정 시점이 서로 달라 시행일을 분리해 관리한다.
   privacyEffectiveDate: string;
   termsEffectiveDate: string;
-  features: Feature[];
   companyRows: CompanyRow[];
   privacySections: PolicySection[];
   termsSections: PolicySection[];
 }
 
 export const CONTACT = {
-  email: 'owner@rgames.co.kr',
   csEmail: 'cs.team@rgames.co.kr',
-  tel: '010-9539-9513',
-  telIntl: '+82-10-9539-9513',
-  googlePlay: 'https://play.google.com/store/apps/details?id=com.rgames.huntertower',
-  oneStore: 'https://m.onestore.co.kr/v2/ko-kr/app/0001006140',
-  appStore: 'https://apps.apple.com/app/hunter-tower-offline-idle-rpg/id6791432040',
 };
 
-export const SCREENSHOTS: Record<Lang, string[]> = {
-  ko: [
-    '/hunter-tower/screenshots/1-main-ko.png',
-    '/hunter-tower/screenshots/2-tower-ko.png',
-    '/hunter-tower/screenshots/3-successor-ko.png',
-    '/hunter-tower/screenshots/4-hunter-ko.png',
-    '/hunter-tower/screenshots/5-relic-ko.png',
-    '/hunter-tower/screenshots/6-auto-battle-ko.png',
-    '/hunter-tower/screenshots/7-reward-ko.png',
-    '/hunter-tower/screenshots/8-ranking-ko.png',
-    '/hunter-tower/screenshots/9-download-ko.png',
-  ],
-  en: [
-    '/hunter-tower/screenshots/1-main-en.png',
-    '/hunter-tower/screenshots/2-tower-en.png',
-    '/hunter-tower/screenshots/3-successor-en.png',
-    '/hunter-tower/screenshots/4-hunter-en.png',
-    '/hunter-tower/screenshots/5-relic-en.png',
-    '/hunter-tower/screenshots/6-auto-battle-en.png',
-    '/hunter-tower/screenshots/7-reward-en.png',
-    '/hunter-tower/screenshots/8-ranking-en.png',
-    '/hunter-tower/screenshots/9-download-en.png',
-  ],
-};
-
-export const HT_ICON =
-  'https://play-lh.googleusercontent.com/LjJRnWoebLGhi2mhmUq2aO-ozVbBls8KIEYHd7hiQEEmbJzTdiuJr-tUPW2oopDzqwhZFKv4opnqCVt8vLCzTg=w240-h240';
+const businessNumber = '680-20-02554';
 
 export const DICT: Record<Lang, Dict> = {
   ko: {
     navGames: '게임',
     navCompany: '회사',
     navContact: '문의',
-    heroBadge: '작은 알에서 시작된 게임 스튜디오',
-    heroTitle: '알을 깨고 나온 게임, 알 게임즈',
     heroDesc:
       '영어 R과 한국어 ‘알’은 소리가 같습니다. 그 소리에서 시작해, 알을 깨고 나오는 마음으로 알 게임즈(R Games)라는 이름을 지었습니다. 짧은 시간에도 성장의 재미가 느껴지는 모바일 게임을 만듭니다.',
-    heroCta: '게임 보러 가기',
-    gamesTitle: '우리가 만든 게임',
-    htGenre: '방치형 · 시뮬레이션 RPG',
-    htDesc:
-      '헌터들이 자동으로 탑을 오르며 몬스터를 물리치는 2D 방치형 타워 클라이밍 RPG. 승급과 유물, 프레스티지로 매 회차가 더 빠르고 강해집니다. 오프라인 보상으로 자리를 비워도 성장은 계속됩니다.',
-    getItOn: '다운로드',
-    upBadge: 'COMING SOON',
-    upTitle: '차기 프로젝트 — 부화 준비 중',
-    upDesc:
-      '다음 알이 부화를 기다리고 있습니다. Hunter Tower의 대규모 업데이트(일일 던전, 월드 보스, 길드)와 함께 신작 소식을 이곳에서 가장 먼저 알려드릴게요.',
+    gamesTitle: '게임 소개',
+    studio: '알 게임즈',
+    upcoming: '출시 예정',
+    learnMore: '게임 소개',
+    download: '다운로드',
+    menu: '메뉴',
+    previousShot: '이전 스크린샷',
+    nextShot: '다음 스크린샷',
+    screenshot: '스크린샷',
+    backToTop: '맨 위로',
     companyTitle: '회사 정보',
-    companyDesc:
-      '알 게임즈는 대한민국에 등록된 게임 개발사입니다. 아래 정보는 사업자등록증 및 D-U-N-S 등록 정보와 일치합니다.',
     contactTitle: '문의하기',
     contactDesc:
       '게임 관련 문의, 버그 제보, 제휴 제안 모두 환영합니다. 이메일로 보내주시면 빠르게 답변드리겠습니다.',
-    addrLabel: '주소',
-    address: '인천광역시 연수구 하모니로 158, 317-C71 (우 21998)',
+    footLegal1: `알 게임즈 (R Games) | 대표: 명석 | 사업자등록번호: ${businessNumber}`,
+    footEmail: '이메일',
     footPrivacy: '개인정보처리방침',
     footTerms: '이용약관',
     footPatchNotes: '패치노트',
     footSupport: '고객지원',
-    footLegal1: '알 게임즈 (R Games) | 대표: 명석 | 사업자등록번호: 680-20-02554',
-    footLegal2: '주소: 인천광역시 연수구 하모니로 158, 317-C71 (우 21998)',
-    footLegal3: '이메일: owner@rgames.co.kr | 전화: 010-9539-9513',
     privacyTitle: '개인정보처리방침',
     termsTitle: '이용약관',
     privacyEffectiveDate: '시행일: 2026년 8월 3일',
     termsEffectiveDate: '시행일: 2026년 7월 11일',
-    features: [
-      { t: '자동 등반', d: '헌터들이 층마다 몬스터를 처치하며 스스로 탑을 오릅니다.' },
-      { t: '9단계 승급', d: 'F부터 O 등급까지, 엘릭서로 헌터를 승급시켜 강해지세요.' },
-      { t: '프레스티지 & 유물', d: '환생으로 엘릭서와 소울스톤을 얻고, 유물로 다음 회차를 가속하세요.' },
-    ],
     companyRows: [
       { k: '법인명 (상호)', v: '알 게임즈 (R Games)' },
-      { k: '대표자', v: '명석' },
-      { k: '사업자등록번호', v: '680-20-02554' },
-      { k: '주소', v: '인천광역시 연수구 하모니로 158, 317-C71 (우 21998)' },
-      { k: '이메일', v: 'owner@rgames.co.kr' },
-      { k: '전화', v: '010-9539-9513' },
       { k: '주요 사업', v: '모바일 게임 개발 및 서비스' },
     ],
     privacySections: [
@@ -179,7 +120,7 @@ export const DICT: Record<Lang, Dict> = {
       },
       {
         h: '9. 개인정보 보호책임자',
-        b: '개인정보 보호책임자: 명석 (대표)\n이메일: owner@rgames.co.kr\n전화: 010-9539-9513\n주소: 인천광역시 연수구 하모니로 158, 317-C71',
+        b: `개인정보 보호책임자: 알 게임즈 대표\n이메일: ${CONTACT.csEmail}`,
       },
       {
         h: '10. 고지의 의무',
@@ -233,51 +174,34 @@ export const DICT: Record<Lang, Dict> = {
     navGames: 'Games',
     navCompany: 'Company',
     navContact: 'Contact',
-    heroBadge: 'A game studio hatched from a tiny egg',
-    heroTitle: 'Freshly hatched games, from R Games',
     heroDesc:
       'In Korean, “R” sounds like al (알) — egg. From that shared sound, and the idea of cracking open an egg, we named ourselves R Games (알 게임즈). We make mobile games where growth feels rewarding, even in short sessions.',
-    heroCta: 'See our games',
-    gamesTitle: 'Our Games',
-    htGenre: 'Idle · Simulation RPG',
-    htDesc:
-      'A 2D idle tower-climbing RPG where hunters automatically climb floors and defeat monsters. Promote hunters, collect relics, and Succession to make every run faster and stronger. Offline rewards keep you growing while you are away.',
-    getItOn: 'GET IT ON',
-    upBadge: 'COMING SOON',
-    upTitle: 'Next project — incubating',
-    upDesc:
-      'The next egg is waiting to hatch. Major Hunter Tower updates (daily dungeons, world boss, guilds) and news about our next title will land here first.',
+    gamesTitle: 'Our games',
+    studio: 'About us',
+    upcoming: 'Coming soon',
+    learnMore: 'Explore',
+    download: 'Download',
+    menu: 'Menu',
+    previousShot: 'Previous screenshot',
+    nextShot: 'Next screenshot',
+    screenshot: 'Screenshot',
+    backToTop: 'Back to top',
     companyTitle: 'Company',
-    companyDesc:
-      'R Games is a game developer registered in the Republic of Korea. The information below matches our business registration and D-U-N-S records.',
     contactTitle: 'Get in touch',
     contactDesc:
       'Game inquiries, bug reports, and partnership proposals are all welcome. Email us and we will get back to you quickly.',
-    addrLabel: 'Address',
-    address: '317, 158 Harmony-ro, Yeonsu-gu, Incheon, 21998, Republic of Korea',
+    footLegal1: `R Games | CEO: Myung Seok | Business Registration No. ${businessNumber}`,
+    footEmail: 'Email',
     footPrivacy: 'Privacy Policy',
     footTerms: 'Terms of Service',
     footPatchNotes: 'Patch Notes',
     footSupport: 'Support',
-    footLegal1: 'R Games | CEO: Myung Seok | Business Registration No. 680-20-02554',
-    footLegal2: 'Address: 317, 158 Harmony-ro, Yeonsu-gu, Incheon, 21998, Republic of Korea',
-    footLegal3: 'Email: owner@rgames.co.kr | Tel: +82-10-9539-9513',
     privacyTitle: 'Privacy Policy',
     termsTitle: 'Terms of Service',
     privacyEffectiveDate: 'Effective date: August 3, 2026',
     termsEffectiveDate: 'Effective date: July 11, 2026',
-    features: [
-      { t: 'Auto climb', d: 'Hunters defeat monsters on each floor and climb upward on their own.' },
-      { t: '9-rank promotion', d: 'Promote hunters from F all the way to O rank with Elixir.' },
-      { t: 'Succession & Relics', d: 'Succession for Elixir and Soul Stones; relics make every next run faster.' },
-    ],
     companyRows: [
       { k: 'Legal name', v: 'R Games (알 게임즈)' },
-      { k: 'CEO', v: 'Myung Seok' },
-      { k: 'Business Reg. No.', v: '680-20-02554' },
-      { k: 'Address', v: '317, 158 Harmony-ro, Yeonsu-gu, Incheon, 21998, Republic of Korea' },
-      { k: 'Email', v: 'owner@rgames.co.kr' },
-      { k: 'Tel', v: '+82-10-9539-9513' },
       { k: 'Business', v: 'Mobile game development and publishing' },
     ],
     privacySections: [
@@ -315,7 +239,7 @@ export const DICT: Record<Lang, Dict> = {
       },
       {
         h: '9. Privacy Officer',
-        b: 'Privacy Officer: Myung Seok (CEO)\nEmail: owner@rgames.co.kr\nTel: +82-10-9539-9513\nAddress: 317, 158 Harmony-ro, Yeonsu-gu, Incheon, Republic of Korea',
+        b: `Privacy Officer: CEO of R Games\nEmail: ${CONTACT.csEmail}`,
       },
       {
         h: '10. Changes to This Policy',
