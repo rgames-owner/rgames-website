@@ -1,9 +1,13 @@
-/** Show the egg above the wordmark in the original 1024 × 1024 logo. */
+import styles from './Home.module.css';
+
+/** Crop the egg from the original logo and set the wordmark beside it. */
 export default function BrandMark() {
   return (
-    <svg viewBox="257 95 510 612" width="40" height="48" overflow="hidden"
-      role="img" aria-label="R GAMES">
-      <image href="/logo.png" width="1024" height="1024" />
-    </svg>
+    <span className={styles.wordmark}>
+      <svg viewBox="257 95 510 612" width="40" height="48" overflow="hidden" aria-hidden="true">
+        <image href="/logo.png" width="1024" height="1024" />
+      </svg>
+      R GAMES
+    </span>
   );
 }

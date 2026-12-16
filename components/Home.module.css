@@ -100,6 +100,17 @@
   justify-content: center;
 }
 
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: .375em;
+  white-space: nowrap;
+  font: 900 1.125rem/1 var(--font-brand);
+  letter-spacing: -.055em;
+}
+
+:global(.footer-top) .wordmark { color: var(--color-ivory); }
+.brand .wordmark { font-size: 1.25rem; }
 .brand svg { width: 2.25rem; height: auto; }
 
 .locale {
@@ -216,6 +227,7 @@
     background: linear-gradient(var(--color-shade), transparent);
   }
   .header[data-scrolled="true"] { background: var(--color-bar); }
+  .brand .wordmark { font-size: 1.75rem; }
   .brand svg { width: clamp(2.5rem, 3.6vw, 3rem); }
   .menu { display: none; }
   .header[data-game] .nav { gap: clamp(1rem, 2.6vw, 3.25rem); font-size: .9375rem; }
@@ -572,6 +584,7 @@
 }
 
 @media (min-width: 46rem) and (max-width: 62rem) {
+  .brand .wordmark { font-size: 1.375rem; }
   .header[data-game] .nav { position: static; transform: none; order: 1; margin-left: auto; gap: 1rem; font-size: .875rem; }
   .header[data-game] .locale { order: 2; margin-left: auto; }
 }
